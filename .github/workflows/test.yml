@@ -11,4 +11,4 @@ jobs:
       - name: Clone bus_msgs
         run: |
           mkdir -p ros2_ws/src
-          git clone https://github.com/<あなたのGitHubユーザー名>/bus_msgs.git ros2_ws/src/bus_msgs
+          git clone https://github.com/YO-1015/bus_msgs.git ros2_ws/src/bus_msgs
