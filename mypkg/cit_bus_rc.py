@@ -9,7 +9,7 @@ from bus_msgs.srv import NextBus
 
 def main():
     rclpy.init()
-    node = Node('listener')
+    node = Node('Cit_Bus_request')
 
     # コマンドライン引数があればそれを使い、なければ「津田沼」をデフォルトにする
     campus = sys.argv[1] if len(sys.argv) > 1 else '津田沼'
