@@ -3,9 +3,13 @@
 <package format="3">
   <name>mypkg</name>
   <version>0.0.0</version>
-  <description>a package for practice</description>
-  <maintainer email="s25c1020kz@chibatech.ac.jp">okyuya</maintainer>
+  <description>CIT 2026 winter shuttle bus timetable service package</description>
+  <maintainer email="s25c1020kz@chibatech.ac.jp">Okino Yuya</maintainer>
   <license>BSD-3-Clause</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>bus_msgs</exec_depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
@@ -15,5 +19,4 @@
   <export>
     <build_type>ament_python</build_type>
   </export>
-  <exec_depend>launch_ros</exec_depend>
 </package>
