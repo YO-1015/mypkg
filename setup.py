@@ -12,13 +12,13 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
-        (os.path.join('share', package_name, 'launch'), glob('launch/*.launch.py')),  #追加
+        (os.path.join('share', package_name, 'launch'), glob('launch/*.launch.py')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='okyuya',
+    maintainer='Okino Yuya',
     maintainer_email='s25c1020kz@chibatech.ac.jp',
-    description='a package for practice',
+    description='CIT 2026 winter shuttle bus timetable service package',
     license='BSD-3-Clause',
     extras_require={
         'test': [
@@ -27,8 +27,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'talker = mypkg.talker:main',      #talker.pyのmain関数をtalkerという名前で
-            'listener = mypkg.listener:main', #後で使うので書いておいてコメントアウト
+            'cit_bus_rp = mypkg.cit_bus_rp:main',
+            'cit_bus_rc = mypkg.cit_bus_rc:main',
         ],
     },
 )
