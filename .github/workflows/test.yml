@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Yuya Okino
+# SPDX-License-Identifier: BSD-3-Clause
+
 name: test
 on: push
 jobs:
