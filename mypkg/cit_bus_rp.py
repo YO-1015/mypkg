@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Okino Yuya
+# SPDX-FileCopyrightText: 2026 Yuya Okino
 # SPDX-License-Identifier: BSD-3-Clause
 
 from datetime import date, datetime

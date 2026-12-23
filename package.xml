@@ -4,7 +4,7 @@
   <name>mypkg</name>
   <version>0.0.0</version>
   <description>CIT 2026 winter shuttle bus timetable service package</description>
-  <maintainer email="s25c1020kz@chibatech.ac.jp">Okino Yuya</maintainer>
+  <maintainer email="s25c1020kz@chibatech.ac.jp">Yuya Okino</maintainer>
   <license>BSD-3-Clause</license>
 
   <exec_depend>rclpy</exec_depend>

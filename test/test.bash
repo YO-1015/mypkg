@@ -1,5 +1,5 @@
 #!/bin/bash -xv
-# SPDX-FileCopyrightText: 2026 Okino Yuya
+# SPDX-FileCopyrightText: 2026 Yuya OKino
 # SPDX-License-Identifier: BSD-3-Clause
 dir=~
 [ "$1" != "" ] && dir="$1"   #引数があったらそこをros2_wsのある場所にする
