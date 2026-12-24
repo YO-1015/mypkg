@@ -25,7 +25,7 @@
 * 依存パッケージ: `bus_msgs`（https://github.com/YO-1015/bus_msgs）
 
 ## テスト環境
-* Ubuntu 24.04 (GitHub Actions: `ros:jazzy`)
+* Ubuntu 24.04
 * ROS 2 Jazzy
 
 ## インストールとビルド
