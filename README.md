@@ -45,15 +45,13 @@ $ source install/setup.bash
 
 端末で以下のコマンドを入力してサービスサーバーを起動します。
 
-```bash
-$ ros2 run mypkg cit_bus_rp
-```
+
+`$ ros2 run mypkg cit_bus_rp`
 
 別の端末を開き、以下のコマンドを入力してサービスクライアントを実行します。引数には出発キャンパス(津田沼または新習志野)を指定します。
 
-```bash
-$ ros2 run mypkg cit_bus_rc 津田沼
-```
+
+`$ ros2 run mypkg cit_bus_rc 津田沼`
 
 ##実行例
 
