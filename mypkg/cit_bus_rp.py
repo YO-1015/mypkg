@@ -73,7 +73,7 @@ def find_next_bus(campus: str, now: datetime) -> tuple[str, str]:
 
 class BusServer(Node):
     def __init__(self):
-        super().__init__('Cit_Bus_response')
+        super().__init__('cit_bus_response')
         self.srv = self.create_service(NextBus, 'next_bus', self.cb)
 
     def cb(self, request, response):
